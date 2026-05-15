@@ -1,0 +1,467 @@
+2026-05-11 21:28:43,421 - INFO - data_dir       :	C:\Users\Alfred\Documents\課程\下\類神經病\archive\ShanghaiTech\part_B
+2026-05-11 21:28:43,421 - INFO - dataset        :	shb
+2026-05-11 21:28:43,421 - INFO - lr             :	1e-05
+2026-05-11 21:28:43,421 - INFO - weight_decay   :	0.0001
+2026-05-11 21:28:43,421 - INFO - resume         :	
+2026-05-11 21:28:43,421 - INFO - max_epoch      :	200
+2026-05-11 21:28:43,421 - INFO - val_epoch      :	5
+2026-05-11 21:28:43,421 - INFO - val_start      :	10
+2026-05-11 21:28:43,421 - INFO - batch_size     :	10
+2026-05-11 21:28:43,421 - INFO - device         :	0
+2026-05-11 21:28:43,421 - INFO - num_workers    :	3
+2026-05-11 21:28:43,421 - INFO - crop_size      :	512
+2026-05-11 21:28:43,421 - INFO - wot            :	0.1
+2026-05-11 21:28:43,421 - INFO - wtv            :	0.01
+2026-05-11 21:28:43,421 - INFO - reg            :	10.0
+2026-05-11 21:28:43,421 - INFO - num_of_iter_in_ot:	100
+2026-05-11 21:28:43,421 - INFO - norm_cood      :	0
+2026-05-11 21:28:43,454 - INFO - using 1 gpus
+2026-05-11 21:28:44,096 - INFO - random initialization
+2026-05-11 21:28:44,165 - INFO - -----Epoch 0/200-----
+2026-05-11 21:30:37,046 - INFO - Epoch 0 Train, Loss: 19.77, OT Loss: -5.05e-07, Wass Distance: 1033.50, OT obj value: 145.40, Count Loss: 19.22, TV Loss: 0.55, MSE: 38.59 MAE: 19.22, Cost 112.9 sec
+2026-05-11 21:30:37,306 - INFO - -----Epoch 1/200-----
+2026-05-11 21:32:09,001 - INFO - Epoch 1 Train, Loss: 8.06, OT Loss: 1.82e-07, Wass Distance: 1186.26, OT obj value: 100.02, Count Loss: 7.54, TV Loss: 0.52, MSE: 16.96 MAE: 7.54, Cost 91.7 sec
+2026-05-11 21:32:09,301 - INFO - -----Epoch 2/200-----
+2026-05-11 21:33:43,288 - INFO - Epoch 2 Train, Loss: 7.40, OT Loss: -9.34e-08, Wass Distance: 1116.96, OT obj value: 94.47, Count Loss: 6.89, TV Loss: 0.51, MSE: 15.48 MAE: 6.89, Cost 94.0 sec
+2026-05-11 21:33:43,611 - INFO - -----Epoch 3/200-----
+2026-05-11 21:35:20,923 - INFO - Epoch 3 Train, Loss: 6.12, OT Loss: -8.00e-07, Wass Distance: 1052.06, OT obj value: 94.27, Count Loss: 5.60, TV Loss: 0.53, MSE: 12.08 MAE: 5.60, Cost 97.3 sec
+2026-05-11 21:35:21,203 - INFO - -----Epoch 4/200-----
+2026-05-11 21:36:56,010 - INFO - Epoch 4 Train, Loss: 5.63, OT Loss: 2.87e-07, Wass Distance: 1021.53, OT obj value: 92.69, Count Loss: 5.11, TV Loss: 0.52, MSE: 11.15 MAE: 5.11, Cost 94.8 sec
+2026-05-11 21:36:56,264 - INFO - -----Epoch 5/200-----
+2026-05-11 21:38:30,217 - INFO - Epoch 5 Train, Loss: 5.66, OT Loss: -9.48e-07, Wass Distance: 997.23, OT obj value: 90.13, Count Loss: 5.14, TV Loss: 0.52, MSE: 12.31 MAE: 5.14, Cost 94.0 sec
+2026-05-11 21:38:30,497 - INFO - -----Epoch 6/200-----
+2026-05-11 21:40:04,904 - INFO - Epoch 6 Train, Loss: 5.52, OT Loss: 7.49e-07, Wass Distance: 954.01, OT obj value: 93.56, Count Loss: 5.02, TV Loss: 0.50, MSE: 10.08 MAE: 5.02, Cost 94.4 sec
+2026-05-11 21:40:05,198 - INFO - -----Epoch 7/200-----
+2026-05-11 21:41:39,365 - INFO - Epoch 7 Train, Loss: 5.39, OT Loss: -1.62e-07, Wass Distance: 980.32, OT obj value: 89.52, Count Loss: 4.92, TV Loss: 0.47, MSE: 11.77 MAE: 4.92, Cost 94.2 sec
+2026-05-11 21:41:39,618 - INFO - -----Epoch 8/200-----
+2026-05-11 21:43:13,505 - INFO - Epoch 8 Train, Loss: 4.70, OT Loss: -1.96e-07, Wass Distance: 943.83, OT obj value: 93.85, Count Loss: 4.23, TV Loss: 0.47, MSE: 11.68 MAE: 4.23, Cost 93.9 sec
+2026-05-11 21:43:13,772 - INFO - -----Epoch 9/200-----
+2026-05-11 21:44:47,445 - INFO - Epoch 9 Train, Loss: 4.76, OT Loss: 2.38e-08, Wass Distance: 916.93, OT obj value: 91.69, Count Loss: 4.27, TV Loss: 0.49, MSE: 9.03 MAE: 4.27, Cost 93.7 sec
+2026-05-11 21:44:47,698 - INFO - -----Epoch 10/200-----
+2026-05-11 21:46:21,830 - INFO - Epoch 10 Train, Loss: 4.32, OT Loss: 1.70e-08, Wass Distance: 898.39, OT obj value: 89.93, Count Loss: 3.86, TV Loss: 0.46, MSE: 8.75 MAE: 3.86, Cost 94.1 sec
+2026-05-11 21:47:04,896 - INFO - Epoch 10 Val, MSE: 26.02 MAE: 13.26, Cost 42.8 sec
+2026-05-11 21:47:04,896 - INFO - save best mse 26.02 mae 13.26 model epoch 10
+2026-05-11 21:47:04,987 - INFO - -----Epoch 11/200-----
+2026-05-11 21:48:27,950 - INFO - Epoch 11 Train, Loss: 4.19, OT Loss: 2.95e-07, Wass Distance: 891.89, OT obj value: 89.83, Count Loss: 3.71, TV Loss: 0.48, MSE: 8.35 MAE: 3.71, Cost 83.0 sec
+2026-05-11 21:48:28,217 - INFO - -----Epoch 12/200-----
+2026-05-11 21:49:50,966 - INFO - Epoch 12 Train, Loss: 4.13, OT Loss: -7.23e-08, Wass Distance: 873.28, OT obj value: 89.74, Count Loss: 3.66, TV Loss: 0.47, MSE: 7.93 MAE: 3.66, Cost 82.7 sec
+2026-05-11 21:49:51,220 - INFO - -----Epoch 13/200-----
+2026-05-11 21:51:13,916 - INFO - Epoch 13 Train, Loss: 4.54, OT Loss: -3.32e-08, Wass Distance: 863.37, OT obj value: 86.11, Count Loss: 4.10, TV Loss: 0.44, MSE: 10.63 MAE: 4.10, Cost 82.7 sec
+2026-05-11 21:51:14,182 - INFO - -----Epoch 14/200-----
+2026-05-11 21:52:36,788 - INFO - Epoch 14 Train, Loss: 3.73, OT Loss: 6.94e-08, Wass Distance: 892.36, OT obj value: 85.71, Count Loss: 3.28, TV Loss: 0.45, MSE: 6.58 MAE: 3.28, Cost 82.6 sec
+2026-05-11 21:52:37,039 - INFO - -----Epoch 15/200-----
+2026-05-11 21:53:59,535 - INFO - Epoch 15 Train, Loss: 4.49, OT Loss: -3.99e-08, Wass Distance: 850.81, OT obj value: 90.27, Count Loss: 4.02, TV Loss: 0.48, MSE: 9.97 MAE: 4.02, Cost 82.5 sec
+2026-05-11 21:54:38,415 - INFO - Epoch 15 Val, MSE: 26.58 MAE: 13.68, Cost 38.6 sec
+2026-05-11 21:54:38,415 - INFO - -----Epoch 16/200-----
+2026-05-11 21:56:01,138 - INFO - Epoch 16 Train, Loss: 3.75, OT Loss: 6.16e-07, Wass Distance: 866.75, OT obj value: 81.58, Count Loss: 3.31, TV Loss: 0.44, MSE: 7.14 MAE: 3.31, Cost 82.7 sec
+2026-05-11 21:56:01,418 - INFO - -----Epoch 17/200-----
+2026-05-11 21:57:23,594 - INFO - Epoch 17 Train, Loss: 4.38, OT Loss: 3.64e-07, Wass Distance: 825.75, OT obj value: 86.93, Count Loss: 3.93, TV Loss: 0.45, MSE: 8.74 MAE: 3.93, Cost 82.2 sec
+2026-05-11 21:57:23,874 - INFO - -----Epoch 18/200-----
+2026-05-11 21:58:46,417 - INFO - Epoch 18 Train, Loss: 4.58, OT Loss: -1.19e-07, Wass Distance: 821.94, OT obj value: 87.13, Count Loss: 4.15, TV Loss: 0.43, MSE: 8.08 MAE: 4.15, Cost 82.5 sec
+2026-05-11 21:58:46,677 - INFO - -----Epoch 19/200-----
+2026-05-11 22:00:09,502 - INFO - Epoch 19 Train, Loss: 3.61, OT Loss: 5.04e-07, Wass Distance: 842.17, OT obj value: 83.05, Count Loss: 3.19, TV Loss: 0.42, MSE: 7.16 MAE: 3.19, Cost 82.8 sec
+2026-05-11 22:00:09,759 - INFO - -----Epoch 20/200-----
+2026-05-11 22:01:33,496 - INFO - Epoch 20 Train, Loss: 3.84, OT Loss: 2.70e-07, Wass Distance: 811.29, OT obj value: 83.59, Count Loss: 3.41, TV Loss: 0.43, MSE: 6.91 MAE: 3.41, Cost 83.7 sec
+2026-05-11 22:02:12,483 - INFO - Epoch 20 Val, MSE: 34.93 MAE: 23.33, Cost 38.7 sec
+2026-05-11 22:02:12,483 - INFO - -----Epoch 21/200-----
+2026-05-11 22:03:35,126 - INFO - Epoch 21 Train, Loss: 4.79, OT Loss: -5.65e-07, Wass Distance: 820.10, OT obj value: 84.51, Count Loss: 4.33, TV Loss: 0.45, MSE: 8.91 MAE: 4.33, Cost 82.6 sec
+2026-05-11 22:03:35,379 - INFO - -----Epoch 22/200-----
+2026-05-11 22:04:58,144 - INFO - Epoch 22 Train, Loss: 5.44, OT Loss: 7.54e-08, Wass Distance: 818.69, OT obj value: 80.08, Count Loss: 4.96, TV Loss: 0.48, MSE: 10.05 MAE: 4.96, Cost 82.8 sec
+2026-05-11 22:04:58,422 - INFO - -----Epoch 23/200-----
+2026-05-11 22:06:21,587 - INFO - Epoch 23 Train, Loss: 4.03, OT Loss: -3.08e-07, Wass Distance: 794.61, OT obj value: 81.44, Count Loss: 3.57, TV Loss: 0.46, MSE: 9.07 MAE: 3.57, Cost 83.2 sec
+2026-05-11 22:06:21,870 - INFO - -----Epoch 24/200-----
+2026-05-11 22:07:44,641 - INFO - Epoch 24 Train, Loss: 3.99, OT Loss: -1.77e-07, Wass Distance: 791.65, OT obj value: 83.78, Count Loss: 3.53, TV Loss: 0.46, MSE: 7.44 MAE: 3.53, Cost 82.8 sec
+2026-05-11 22:07:44,908 - INFO - -----Epoch 25/200-----
+2026-05-11 22:09:07,860 - INFO - Epoch 25 Train, Loss: 3.93, OT Loss: -4.98e-07, Wass Distance: 796.85, OT obj value: 80.84, Count Loss: 3.48, TV Loss: 0.46, MSE: 7.36 MAE: 3.48, Cost 83.0 sec
+2026-05-11 22:09:46,872 - INFO - Epoch 25 Val, MSE: 26.10 MAE: 18.69, Cost 38.7 sec
+2026-05-11 22:09:46,872 - INFO - -----Epoch 26/200-----
+2026-05-11 22:11:10,007 - INFO - Epoch 26 Train, Loss: 4.97, OT Loss: 1.21e-07, Wass Distance: 775.54, OT obj value: 85.33, Count Loss: 4.50, TV Loss: 0.47, MSE: 8.94 MAE: 4.50, Cost 83.1 sec
+2026-05-11 22:11:10,301 - INFO - -----Epoch 27/200-----
+2026-05-11 22:12:33,344 - INFO - Epoch 27 Train, Loss: 3.96, OT Loss: -5.36e-07, Wass Distance: 785.68, OT obj value: 79.52, Count Loss: 3.51, TV Loss: 0.45, MSE: 8.27 MAE: 3.51, Cost 83.0 sec
+2026-05-11 22:12:33,611 - INFO - -----Epoch 28/200-----
+2026-05-11 22:13:56,600 - INFO - Epoch 28 Train, Loss: 3.35, OT Loss: 1.35e-08, Wass Distance: 780.76, OT obj value: 79.98, Count Loss: 2.90, TV Loss: 0.45, MSE: 7.86 MAE: 2.90, Cost 83.0 sec
+2026-05-11 22:13:56,867 - INFO - -----Epoch 29/200-----
+2026-05-11 22:15:19,590 - INFO - Epoch 29 Train, Loss: 4.31, OT Loss: 1.45e-07, Wass Distance: 746.52, OT obj value: 79.59, Count Loss: 3.88, TV Loss: 0.44, MSE: 7.99 MAE: 3.88, Cost 82.7 sec
+2026-05-11 22:15:19,843 - INFO - -----Epoch 30/200-----
+2026-05-11 22:16:42,673 - INFO - Epoch 30 Train, Loss: 3.92, OT Loss: -1.19e-06, Wass Distance: 771.61, OT obj value: 81.11, Count Loss: 3.46, TV Loss: 0.46, MSE: 7.97 MAE: 3.46, Cost 82.8 sec
+2026-05-11 22:17:21,633 - INFO - Epoch 30 Val, MSE: 21.17 MAE: 11.97, Cost 38.7 sec
+2026-05-11 22:17:21,633 - INFO - save best mse 21.17 mae 11.97 model epoch 30
+2026-05-11 22:17:21,726 - INFO - -----Epoch 31/200-----
+2026-05-11 22:18:44,462 - INFO - Epoch 31 Train, Loss: 3.63, OT Loss: 3.01e-07, Wass Distance: 766.82, OT obj value: 81.60, Count Loss: 3.17, TV Loss: 0.46, MSE: 7.74 MAE: 3.17, Cost 82.7 sec
+2026-05-11 22:18:44,729 - INFO - -----Epoch 32/200-----
+2026-05-11 22:20:07,625 - INFO - Epoch 32 Train, Loss: 3.93, OT Loss: 4.32e-07, Wass Distance: 762.47, OT obj value: 79.68, Count Loss: 3.47, TV Loss: 0.46, MSE: 8.39 MAE: 3.47, Cost 82.9 sec
+2026-05-11 22:20:07,892 - INFO - -----Epoch 33/200-----
+2026-05-11 22:21:31,175 - INFO - Epoch 33 Train, Loss: 4.00, OT Loss: 5.12e-09, Wass Distance: 735.31, OT obj value: 82.15, Count Loss: 3.58, TV Loss: 0.42, MSE: 6.56 MAE: 3.58, Cost 83.3 sec
+2026-05-11 22:21:31,442 - INFO - -----Epoch 34/200-----
+2026-05-11 22:22:54,938 - INFO - Epoch 34 Train, Loss: 3.88, OT Loss: -3.51e-07, Wass Distance: 753.92, OT obj value: 77.47, Count Loss: 3.43, TV Loss: 0.45, MSE: 8.92 MAE: 3.43, Cost 83.5 sec
+2026-05-11 22:22:55,205 - INFO - -----Epoch 35/200-----
+2026-05-11 22:24:18,555 - INFO - Epoch 35 Train, Loss: 4.64, OT Loss: 6.93e-08, Wass Distance: 739.48, OT obj value: 82.35, Count Loss: 4.20, TV Loss: 0.45, MSE: 10.18 MAE: 4.20, Cost 83.3 sec
+2026-05-11 22:24:57,702 - INFO - Epoch 35 Val, MSE: 37.06 MAE: 24.61, Cost 38.9 sec
+2026-05-11 22:24:57,702 - INFO - -----Epoch 36/200-----
+2026-05-11 22:26:20,945 - INFO - Epoch 36 Train, Loss: 5.46, OT Loss: -2.54e-07, Wass Distance: 741.06, OT obj value: 84.63, Count Loss: 5.00, TV Loss: 0.46, MSE: 10.01 MAE: 5.00, Cost 83.2 sec
+2026-05-11 22:26:21,279 - INFO - -----Epoch 37/200-----
+2026-05-11 22:27:44,254 - INFO - Epoch 37 Train, Loss: 4.78, OT Loss: 3.50e-07, Wass Distance: 762.29, OT obj value: 76.53, Count Loss: 4.30, TV Loss: 0.48, MSE: 10.35 MAE: 4.30, Cost 83.0 sec
+2026-05-11 22:27:44,521 - INFO - -----Epoch 38/200-----
+2026-05-11 22:29:07,748 - INFO - Epoch 38 Train, Loss: 3.77, OT Loss: -3.65e-07, Wass Distance: 737.81, OT obj value: 73.52, Count Loss: 3.33, TV Loss: 0.44, MSE: 7.01 MAE: 3.33, Cost 83.2 sec
+2026-05-11 22:29:08,004 - INFO - -----Epoch 39/200-----
+2026-05-11 22:30:30,834 - INFO - Epoch 39 Train, Loss: 3.63, OT Loss: 4.46e-08, Wass Distance: 723.72, OT obj value: 77.62, Count Loss: 3.17, TV Loss: 0.46, MSE: 6.54 MAE: 3.17, Cost 82.8 sec
+2026-05-11 22:30:31,087 - INFO - -----Epoch 40/200-----
+2026-05-11 22:31:54,490 - INFO - Epoch 40 Train, Loss: 2.94, OT Loss: 1.12e-07, Wass Distance: 734.43, OT obj value: 77.34, Count Loss: 2.51, TV Loss: 0.43, MSE: 6.71 MAE: 2.51, Cost 83.4 sec
+2026-05-11 22:32:33,517 - INFO - Epoch 40 Val, MSE: 18.16 MAE: 10.90, Cost 38.7 sec
+2026-05-11 22:32:33,517 - INFO - save best mse 18.16 mae 10.90 model epoch 40
+2026-05-11 22:32:33,611 - INFO - -----Epoch 41/200-----
+2026-05-11 22:33:56,854 - INFO - Epoch 41 Train, Loss: 3.51, OT Loss: 1.50e-07, Wass Distance: 742.38, OT obj value: 79.94, Count Loss: 3.05, TV Loss: 0.46, MSE: 6.69 MAE: 3.05, Cost 83.2 sec
+2026-05-11 22:33:57,133 - INFO - -----Epoch 42/200-----
+2026-05-11 22:35:20,230 - INFO - Epoch 42 Train, Loss: 2.85, OT Loss: 5.87e-07, Wass Distance: 728.60, OT obj value: 77.91, Count Loss: 2.42, TV Loss: 0.43, MSE: 5.61 MAE: 2.42, Cost 83.1 sec
+2026-05-11 22:35:20,496 - INFO - -----Epoch 43/200-----
+2026-05-11 22:36:43,419 - INFO - Epoch 43 Train, Loss: 4.54, OT Loss: -3.10e-07, Wass Distance: 710.88, OT obj value: 80.45, Count Loss: 4.08, TV Loss: 0.46, MSE: 8.91 MAE: 4.08, Cost 82.9 sec
+2026-05-11 22:36:43,686 - INFO - -----Epoch 44/200-----
+2026-05-11 22:38:06,382 - INFO - Epoch 44 Train, Loss: 3.44, OT Loss: 1.52e-07, Wass Distance: 716.17, OT obj value: 70.82, Count Loss: 3.01, TV Loss: 0.44, MSE: 8.49 MAE: 3.01, Cost 82.7 sec
+2026-05-11 22:38:06,636 - INFO - -----Epoch 45/200-----
+2026-05-11 22:39:29,692 - INFO - Epoch 45 Train, Loss: 3.01, OT Loss: -3.55e-07, Wass Distance: 718.74, OT obj value: 76.19, Count Loss: 2.55, TV Loss: 0.45, MSE: 6.28 MAE: 2.55, Cost 83.1 sec
+2026-05-11 22:40:08,812 - INFO - Epoch 45 Val, MSE: 16.55 MAE: 9.70, Cost 38.9 sec
+2026-05-11 22:40:08,812 - INFO - save best mse 16.55 mae 9.70 model epoch 45
+2026-05-11 22:40:08,902 - INFO - -----Epoch 46/200-----
+2026-05-11 22:41:32,576 - INFO - Epoch 46 Train, Loss: 3.96, OT Loss: 2.25e-07, Wass Distance: 705.20, OT obj value: 77.92, Count Loss: 3.52, TV Loss: 0.44, MSE: 7.64 MAE: 3.52, Cost 83.7 sec
+2026-05-11 22:41:32,859 - INFO - -----Epoch 47/200-----
+2026-05-11 22:42:59,902 - INFO - Epoch 47 Train, Loss: 3.83, OT Loss: -6.65e-08, Wass Distance: 721.86, OT obj value: 75.20, Count Loss: 3.38, TV Loss: 0.46, MSE: 7.11 MAE: 3.38, Cost 87.0 sec
+2026-05-11 22:43:00,167 - INFO - -----Epoch 48/200-----
+2026-05-11 22:44:22,703 - INFO - Epoch 48 Train, Loss: 4.81, OT Loss: -2.68e-07, Wass Distance: 715.22, OT obj value: 79.31, Count Loss: 4.34, TV Loss: 0.46, MSE: 9.46 MAE: 4.34, Cost 82.5 sec
+2026-05-11 22:44:22,969 - INFO - -----Epoch 49/200-----
+2026-05-11 22:45:45,692 - INFO - Epoch 49 Train, Loss: 3.41, OT Loss: 1.22e-07, Wass Distance: 703.33, OT obj value: 74.08, Count Loss: 2.97, TV Loss: 0.44, MSE: 5.94 MAE: 2.97, Cost 82.7 sec
+2026-05-11 22:45:45,959 - INFO - -----Epoch 50/200-----
+2026-05-11 22:47:08,869 - INFO - Epoch 50 Train, Loss: 2.88, OT Loss: -3.23e-07, Wass Distance: 720.40, OT obj value: 75.54, Count Loss: 2.44, TV Loss: 0.44, MSE: 4.74 MAE: 2.44, Cost 82.9 sec
+2026-05-11 22:47:47,976 - INFO - Epoch 50 Val, MSE: 18.65 MAE: 10.68, Cost 38.8 sec
+2026-05-11 22:47:47,976 - INFO - -----Epoch 51/200-----
+2026-05-11 22:49:10,765 - INFO - Epoch 51 Train, Loss: 3.88, OT Loss: 7.64e-08, Wass Distance: 707.90, OT obj value: 74.74, Count Loss: 3.42, TV Loss: 0.46, MSE: 6.65 MAE: 3.42, Cost 82.8 sec
+2026-05-11 22:49:11,045 - INFO - -----Epoch 52/200-----
+2026-05-11 22:50:33,621 - INFO - Epoch 52 Train, Loss: 3.45, OT Loss: -5.46e-07, Wass Distance: 687.34, OT obj value: 75.76, Count Loss: 3.01, TV Loss: 0.45, MSE: 6.91 MAE: 3.01, Cost 82.6 sec
+2026-05-11 22:50:33,901 - INFO - -----Epoch 53/200-----
+2026-05-11 22:51:56,651 - INFO - Epoch 53 Train, Loss: 3.69, OT Loss: -9.18e-08, Wass Distance: 675.22, OT obj value: 70.44, Count Loss: 3.28, TV Loss: 0.41, MSE: 6.26 MAE: 3.28, Cost 82.7 sec
+2026-05-11 22:51:56,918 - INFO - -----Epoch 54/200-----
+2026-05-11 22:53:19,414 - INFO - Epoch 54 Train, Loss: 3.30, OT Loss: -3.76e-07, Wass Distance: 688.99, OT obj value: 76.14, Count Loss: 2.88, TV Loss: 0.42, MSE: 8.04 MAE: 2.88, Cost 82.5 sec
+2026-05-11 22:53:19,680 - INFO - -----Epoch 55/200-----
+2026-05-11 22:54:42,230 - INFO - Epoch 55 Train, Loss: 3.17, OT Loss: -6.88e-07, Wass Distance: 696.17, OT obj value: 78.76, Count Loss: 2.74, TV Loss: 0.43, MSE: 5.21 MAE: 2.74, Cost 82.5 sec
+2026-05-11 22:55:21,163 - INFO - Epoch 55 Val, MSE: 21.14 MAE: 13.57, Cost 38.7 sec
+2026-05-11 22:55:21,163 - INFO - -----Epoch 56/200-----
+2026-05-11 22:56:43,566 - INFO - Epoch 56 Train, Loss: 2.59, OT Loss: 3.48e-08, Wass Distance: 692.28, OT obj value: 73.46, Count Loss: 2.19, TV Loss: 0.39, MSE: 4.35 MAE: 2.19, Cost 82.4 sec
+2026-05-11 22:56:43,833 - INFO - -----Epoch 57/200-----
+2026-05-11 22:58:06,449 - INFO - Epoch 57 Train, Loss: 2.99, OT Loss: 1.59e-08, Wass Distance: 687.70, OT obj value: 77.81, Count Loss: 2.57, TV Loss: 0.41, MSE: 4.94 MAE: 2.57, Cost 82.6 sec
+2026-05-11 22:58:06,716 - INFO - -----Epoch 58/200-----
+2026-05-11 22:59:29,252 - INFO - Epoch 58 Train, Loss: 3.05, OT Loss: -6.12e-07, Wass Distance: 669.96, OT obj value: 75.78, Count Loss: 2.60, TV Loss: 0.45, MSE: 5.07 MAE: 2.60, Cost 82.5 sec
+2026-05-11 22:59:29,518 - INFO - -----Epoch 59/200-----
+2026-05-11 23:00:51,969 - INFO - Epoch 59 Train, Loss: 2.99, OT Loss: -5.41e-08, Wass Distance: 681.24, OT obj value: 74.80, Count Loss: 2.59, TV Loss: 0.40, MSE: 6.32 MAE: 2.59, Cost 82.5 sec
+2026-05-11 23:00:52,228 - INFO - -----Epoch 60/200-----
+2026-05-11 23:02:14,924 - INFO - Epoch 60 Train, Loss: 3.85, OT Loss: -1.91e-07, Wass Distance: 701.85, OT obj value: 75.49, Count Loss: 3.41, TV Loss: 0.44, MSE: 8.98 MAE: 3.41, Cost 82.7 sec
+2026-05-11 23:02:53,964 - INFO - Epoch 60 Val, MSE: 16.91 MAE: 9.88, Cost 38.8 sec
+2026-05-11 23:02:53,964 - INFO - -----Epoch 61/200-----
+2026-05-11 23:04:16,783 - INFO - Epoch 61 Train, Loss: 3.64, OT Loss: 1.15e-07, Wass Distance: 692.38, OT obj value: 74.73, Count Loss: 3.22, TV Loss: 0.42, MSE: 6.26 MAE: 3.22, Cost 82.8 sec
+2026-05-11 23:04:17,047 - INFO - -----Epoch 62/200-----
+2026-05-11 23:05:40,237 - INFO - Epoch 62 Train, Loss: 3.14, OT Loss: 1.47e-07, Wass Distance: 679.54, OT obj value: 69.12, Count Loss: 2.69, TV Loss: 0.44, MSE: 6.67 MAE: 2.69, Cost 83.2 sec
+2026-05-11 23:05:40,517 - INFO - -----Epoch 63/200-----
+2026-05-11 23:07:03,787 - INFO - Epoch 63 Train, Loss: 3.27, OT Loss: 5.08e-08, Wass Distance: 669.31, OT obj value: 76.26, Count Loss: 2.85, TV Loss: 0.42, MSE: 7.59 MAE: 2.85, Cost 83.3 sec
+2026-05-11 23:07:04,053 - INFO - -----Epoch 64/200-----
+2026-05-11 23:08:27,110 - INFO - Epoch 64 Train, Loss: 2.53, OT Loss: -9.47e-08, Wass Distance: 660.85, OT obj value: 73.41, Count Loss: 2.13, TV Loss: 0.39, MSE: 3.98 MAE: 2.13, Cost 83.1 sec
+2026-05-11 23:08:27,376 - INFO - -----Epoch 65/200-----
+2026-05-11 23:09:50,606 - INFO - Epoch 65 Train, Loss: 2.99, OT Loss: 5.39e-08, Wass Distance: 677.62, OT obj value: 72.00, Count Loss: 2.57, TV Loss: 0.43, MSE: 4.61 MAE: 2.57, Cost 83.2 sec
+2026-05-11 23:10:29,673 - INFO - Epoch 65 Val, MSE: 17.42 MAE: 10.80, Cost 38.8 sec
+2026-05-11 23:10:29,673 - INFO - -----Epoch 66/200-----
+2026-05-11 23:11:53,036 - INFO - Epoch 66 Train, Loss: 3.87, OT Loss: -4.78e-07, Wass Distance: 670.99, OT obj value: 73.39, Count Loss: 3.44, TV Loss: 0.42, MSE: 7.22 MAE: 3.44, Cost 83.4 sec
+2026-05-11 23:11:53,303 - INFO - -----Epoch 67/200-----
+2026-05-11 23:13:16,452 - INFO - Epoch 67 Train, Loss: 4.07, OT Loss: 1.98e-07, Wass Distance: 668.07, OT obj value: 72.07, Count Loss: 3.59, TV Loss: 0.48, MSE: 6.83 MAE: 3.59, Cost 83.1 sec
+2026-05-11 23:13:16,723 - INFO - -----Epoch 68/200-----
+2026-05-11 23:14:40,069 - INFO - Epoch 68 Train, Loss: 3.22, OT Loss: 3.46e-07, Wass Distance: 673.47, OT obj value: 74.84, Count Loss: 2.79, TV Loss: 0.43, MSE: 6.38 MAE: 2.79, Cost 83.3 sec
+2026-05-11 23:14:40,349 - INFO - -----Epoch 69/200-----
+2026-05-11 23:16:03,579 - INFO - Epoch 69 Train, Loss: 2.61, OT Loss: 2.93e-07, Wass Distance: 665.83, OT obj value: 77.67, Count Loss: 2.19, TV Loss: 0.42, MSE: 4.08 MAE: 2.19, Cost 83.2 sec
+2026-05-11 23:16:03,845 - INFO - -----Epoch 70/200-----
+2026-05-11 23:17:27,155 - INFO - Epoch 70 Train, Loss: 3.10, OT Loss: -5.64e-08, Wass Distance: 654.08, OT obj value: 72.29, Count Loss: 2.65, TV Loss: 0.45, MSE: 5.79 MAE: 2.65, Cost 83.3 sec
+2026-05-11 23:18:06,262 - INFO - Epoch 70 Val, MSE: 16.93 MAE: 10.14, Cost 38.8 sec
+2026-05-11 23:18:06,262 - INFO - -----Epoch 71/200-----
+2026-05-11 23:19:29,518 - INFO - Epoch 71 Train, Loss: 3.72, OT Loss: 3.90e-08, Wass Distance: 669.73, OT obj value: 71.32, Count Loss: 3.25, TV Loss: 0.46, MSE: 9.18 MAE: 3.25, Cost 83.3 sec
+2026-05-11 23:19:29,785 - INFO - -----Epoch 72/200-----
+2026-05-11 23:20:53,268 - INFO - Epoch 72 Train, Loss: 3.71, OT Loss: -2.80e-07, Wass Distance: 653.09, OT obj value: 72.16, Count Loss: 3.29, TV Loss: 0.42, MSE: 6.48 MAE: 3.29, Cost 83.5 sec
+2026-05-11 23:20:53,544 - INFO - -----Epoch 73/200-----
+2026-05-11 23:22:17,058 - INFO - Epoch 73 Train, Loss: 2.79, OT Loss: 3.15e-07, Wass Distance: 661.54, OT obj value: 73.74, Count Loss: 2.37, TV Loss: 0.42, MSE: 6.03 MAE: 2.37, Cost 83.5 sec
+2026-05-11 23:22:17,325 - INFO - -----Epoch 74/200-----
+2026-05-11 23:23:40,701 - INFO - Epoch 74 Train, Loss: 3.11, OT Loss: 4.01e-07, Wass Distance: 653.95, OT obj value: 72.67, Count Loss: 2.66, TV Loss: 0.45, MSE: 5.33 MAE: 2.66, Cost 83.4 sec
+2026-05-11 23:23:40,981 - INFO - -----Epoch 75/200-----
+2026-05-11 23:25:04,319 - INFO - Epoch 75 Train, Loss: 3.11, OT Loss: -6.44e-07, Wass Distance: 655.02, OT obj value: 69.90, Count Loss: 2.70, TV Loss: 0.41, MSE: 6.35 MAE: 2.70, Cost 83.3 sec
+2026-05-11 23:25:43,345 - INFO - Epoch 75 Val, MSE: 24.42 MAE: 16.82, Cost 38.8 sec
+2026-05-11 23:25:43,345 - INFO - -----Epoch 76/200-----
+2026-05-11 23:27:07,188 - INFO - Epoch 76 Train, Loss: 3.14, OT Loss: 3.95e-07, Wass Distance: 639.63, OT obj value: 72.67, Count Loss: 2.72, TV Loss: 0.42, MSE: 7.54 MAE: 2.72, Cost 83.8 sec
+2026-05-11 23:27:07,454 - INFO - -----Epoch 77/200-----
+2026-05-11 23:28:30,857 - INFO - Epoch 77 Train, Loss: 2.54, OT Loss: 2.20e-07, Wass Distance: 645.46, OT obj value: 71.05, Count Loss: 2.12, TV Loss: 0.43, MSE: 4.52 MAE: 2.12, Cost 83.4 sec
+2026-05-11 23:28:31,124 - INFO - -----Epoch 78/200-----
+2026-05-11 23:29:54,714 - INFO - Epoch 78 Train, Loss: 3.53, OT Loss: -2.44e-08, Wass Distance: 645.69, OT obj value: 69.72, Count Loss: 3.09, TV Loss: 0.44, MSE: 7.72 MAE: 3.09, Cost 83.6 sec
+2026-05-11 23:29:54,980 - INFO - -----Epoch 79/200-----
+2026-05-11 23:31:18,303 - INFO - Epoch 79 Train, Loss: 3.18, OT Loss: -1.66e-07, Wass Distance: 623.07, OT obj value: 71.91, Count Loss: 2.77, TV Loss: 0.41, MSE: 5.46 MAE: 2.77, Cost 83.3 sec
+2026-05-11 23:31:18,584 - INFO - -----Epoch 80/200-----
+2026-05-11 23:32:42,093 - INFO - Epoch 80 Train, Loss: 4.49, OT Loss: -3.55e-07, Wass Distance: 636.41, OT obj value: 72.81, Count Loss: 4.09, TV Loss: 0.40, MSE: 9.52 MAE: 4.09, Cost 83.5 sec
+2026-05-11 23:33:21,267 - INFO - Epoch 80 Val, MSE: 18.09 MAE: 13.13, Cost 38.9 sec
+2026-05-11 23:33:21,267 - INFO - -----Epoch 81/200-----
+2026-05-11 23:34:44,496 - INFO - Epoch 81 Train, Loss: 4.11, OT Loss: 4.19e-07, Wass Distance: 633.84, OT obj value: 73.46, Count Loss: 3.67, TV Loss: 0.44, MSE: 7.89 MAE: 3.67, Cost 83.2 sec
+2026-05-11 23:34:44,765 - INFO - -----Epoch 82/200-----
+2026-05-11 23:36:07,806 - INFO - Epoch 82 Train, Loss: 3.87, OT Loss: -6.50e-07, Wass Distance: 642.50, OT obj value: 65.77, Count Loss: 3.43, TV Loss: 0.44, MSE: 7.48 MAE: 3.43, Cost 83.0 sec
+2026-05-11 23:36:08,073 - INFO - -----Epoch 83/200-----
+2026-05-11 23:37:31,075 - INFO - Epoch 83 Train, Loss: 2.54, OT Loss: 2.57e-07, Wass Distance: 615.99, OT obj value: 73.55, Count Loss: 2.14, TV Loss: 0.40, MSE: 4.15 MAE: 2.14, Cost 83.0 sec
+2026-05-11 23:37:31,316 - INFO - -----Epoch 84/200-----
+2026-05-11 23:38:54,585 - INFO - Epoch 84 Train, Loss: 3.20, OT Loss: 2.90e-07, Wass Distance: 643.01, OT obj value: 72.47, Count Loss: 2.79, TV Loss: 0.41, MSE: 5.88 MAE: 2.79, Cost 83.3 sec
+2026-05-11 23:38:54,839 - INFO - -----Epoch 85/200-----
+2026-05-11 23:40:17,881 - INFO - Epoch 85 Train, Loss: 3.20, OT Loss: 1.63e-07, Wass Distance: 639.80, OT obj value: 71.58, Count Loss: 2.78, TV Loss: 0.42, MSE: 5.59 MAE: 2.78, Cost 83.0 sec
+2026-05-11 23:40:56,922 - INFO - Epoch 85 Val, MSE: 15.79 MAE: 9.44, Cost 38.8 sec
+2026-05-11 23:40:56,922 - INFO - save best mse 15.79 mae 9.44 model epoch 85
+2026-05-11 23:40:57,002 - INFO - -----Epoch 86/200-----
+2026-05-11 23:42:20,190 - INFO - Epoch 86 Train, Loss: 2.78, OT Loss: -5.33e-07, Wass Distance: 630.18, OT obj value: 71.30, Count Loss: 2.36, TV Loss: 0.41, MSE: 5.09 MAE: 2.36, Cost 83.2 sec
+2026-05-11 23:42:20,457 - INFO - -----Epoch 87/200-----
+2026-05-11 23:43:43,073 - INFO - Epoch 87 Train, Loss: 3.08, OT Loss: 3.97e-07, Wass Distance: 637.94, OT obj value: 73.26, Count Loss: 2.67, TV Loss: 0.40, MSE: 4.97 MAE: 2.67, Cost 82.6 sec
+2026-05-11 23:43:43,340 - INFO - -----Epoch 88/200-----
+2026-05-11 23:45:06,502 - INFO - Epoch 88 Train, Loss: 2.69, OT Loss: -3.21e-07, Wass Distance: 633.18, OT obj value: 71.53, Count Loss: 2.27, TV Loss: 0.42, MSE: 5.78 MAE: 2.27, Cost 83.2 sec
+2026-05-11 23:45:06,756 - INFO - -----Epoch 89/200-----
+2026-05-11 23:46:30,238 - INFO - Epoch 89 Train, Loss: 3.15, OT Loss: -2.87e-08, Wass Distance: 632.46, OT obj value: 67.06, Count Loss: 2.73, TV Loss: 0.42, MSE: 7.28 MAE: 2.73, Cost 83.5 sec
+2026-05-11 23:46:30,519 - INFO - -----Epoch 90/200-----
+2026-05-11 23:47:53,641 - INFO - Epoch 90 Train, Loss: 2.77, OT Loss: -2.01e-07, Wass Distance: 620.92, OT obj value: 71.67, Count Loss: 2.36, TV Loss: 0.41, MSE: 6.90 MAE: 2.36, Cost 83.1 sec
+2026-05-11 23:48:32,895 - INFO - Epoch 90 Val, MSE: 30.51 MAE: 19.57, Cost 39.0 sec
+2026-05-11 23:48:32,908 - INFO - -----Epoch 91/200-----
+2026-05-11 23:49:55,693 - INFO - Epoch 91 Train, Loss: 3.50, OT Loss: 9.84e-07, Wass Distance: 623.35, OT obj value: 70.43, Count Loss: 3.06, TV Loss: 0.43, MSE: 5.93 MAE: 3.06, Cost 82.8 sec
+2026-05-11 23:49:55,960 - INFO - -----Epoch 92/200-----
+2026-05-11 23:51:18,606 - INFO - Epoch 92 Train, Loss: 3.12, OT Loss: 1.13e-07, Wass Distance: 617.70, OT obj value: 71.21, Count Loss: 2.72, TV Loss: 0.40, MSE: 6.03 MAE: 2.72, Cost 82.6 sec
+2026-05-11 23:51:18,889 - INFO - -----Epoch 93/200-----
+2026-05-11 23:52:41,515 - INFO - Epoch 93 Train, Loss: 3.40, OT Loss: 4.46e-07, Wass Distance: 630.04, OT obj value: 62.05, Count Loss: 2.97, TV Loss: 0.43, MSE: 6.26 MAE: 2.97, Cost 82.6 sec
+2026-05-11 23:52:41,789 - INFO - -----Epoch 94/200-----
+2026-05-11 23:54:04,704 - INFO - Epoch 94 Train, Loss: 3.26, OT Loss: -1.24e-07, Wass Distance: 631.20, OT obj value: 67.04, Count Loss: 2.83, TV Loss: 0.43, MSE: 7.30 MAE: 2.83, Cost 82.9 sec
+2026-05-11 23:54:04,971 - INFO - -----Epoch 95/200-----
+2026-05-11 23:55:27,773 - INFO - Epoch 95 Train, Loss: 3.33, OT Loss: 2.01e-07, Wass Distance: 612.58, OT obj value: 69.32, Count Loss: 2.90, TV Loss: 0.43, MSE: 6.23 MAE: 2.90, Cost 82.8 sec
+2026-05-11 23:56:06,964 - INFO - Epoch 95 Val, MSE: 14.93 MAE: 9.85, Cost 38.9 sec
+2026-05-11 23:56:06,964 - INFO - save best mse 14.93 mae 9.85 model epoch 95
+2026-05-11 23:56:07,040 - INFO - -----Epoch 96/200-----
+2026-05-11 23:57:29,724 - INFO - Epoch 96 Train, Loss: 3.33, OT Loss: 4.37e-07, Wass Distance: 610.54, OT obj value: 67.60, Count Loss: 2.90, TV Loss: 0.43, MSE: 7.20 MAE: 2.90, Cost 82.7 sec
+2026-05-11 23:57:29,975 - INFO - -----Epoch 97/200-----
+2026-05-11 23:58:52,390 - INFO - Epoch 97 Train, Loss: 3.06, OT Loss: -3.76e-07, Wass Distance: 618.02, OT obj value: 70.13, Count Loss: 2.64, TV Loss: 0.42, MSE: 5.97 MAE: 2.64, Cost 82.4 sec
+2026-05-11 23:58:52,670 - INFO - -----Epoch 98/200-----
+2026-05-12 00:00:15,446 - INFO - Epoch 98 Train, Loss: 3.19, OT Loss: -1.30e-07, Wass Distance: 613.42, OT obj value: 69.51, Count Loss: 2.76, TV Loss: 0.42, MSE: 7.75 MAE: 2.76, Cost 82.8 sec
+2026-05-12 00:00:15,712 - INFO - -----Epoch 99/200-----
+2026-05-12 00:01:38,435 - INFO - Epoch 99 Train, Loss: 3.22, OT Loss: 2.00e-08, Wass Distance: 616.25, OT obj value: 69.14, Count Loss: 2.79, TV Loss: 0.43, MSE: 5.76 MAE: 2.79, Cost 82.7 sec
+2026-05-12 00:01:38,701 - INFO - -----Epoch 100/200-----
+2026-05-12 00:03:01,770 - INFO - Epoch 100 Train, Loss: 3.27, OT Loss: -2.43e-07, Wass Distance: 607.78, OT obj value: 69.19, Count Loss: 2.84, TV Loss: 0.42, MSE: 5.96 MAE: 2.84, Cost 83.1 sec
+2026-05-12 00:03:41,104 - INFO - Epoch 100 Val, MSE: 16.16 MAE: 11.19, Cost 39.1 sec
+2026-05-12 00:03:41,104 - INFO - -----Epoch 101/200-----
+2026-05-12 00:05:03,986 - INFO - Epoch 101 Train, Loss: 3.66, OT Loss: 8.62e-08, Wass Distance: 622.42, OT obj value: 67.02, Count Loss: 3.23, TV Loss: 0.43, MSE: 7.64 MAE: 3.23, Cost 82.9 sec
+2026-05-12 00:05:04,252 - INFO - -----Epoch 102/200-----
+2026-05-12 00:06:27,415 - INFO - Epoch 102 Train, Loss: 3.07, OT Loss: 7.36e-08, Wass Distance: 609.43, OT obj value: 66.59, Count Loss: 2.65, TV Loss: 0.43, MSE: 6.55 MAE: 2.65, Cost 83.2 sec
+2026-05-12 00:06:27,682 - INFO - -----Epoch 103/200-----
+2026-05-12 00:07:50,911 - INFO - Epoch 103 Train, Loss: 2.64, OT Loss: 2.30e-07, Wass Distance: 606.56, OT obj value: 67.22, Count Loss: 2.23, TV Loss: 0.40, MSE: 7.12 MAE: 2.23, Cost 83.2 sec
+2026-05-12 00:07:51,208 - INFO - -----Epoch 104/200-----
+2026-05-12 00:09:14,753 - INFO - Epoch 104 Train, Loss: 2.76, OT Loss: -1.25e-07, Wass Distance: 602.23, OT obj value: 63.77, Count Loss: 2.34, TV Loss: 0.42, MSE: 5.01 MAE: 2.34, Cost 83.5 sec
+2026-05-12 00:09:15,020 - INFO - -----Epoch 105/200-----
+2026-05-12 00:10:38,342 - INFO - Epoch 105 Train, Loss: 3.23, OT Loss: 6.58e-08, Wass Distance: 610.33, OT obj value: 61.25, Count Loss: 2.81, TV Loss: 0.43, MSE: 7.26 MAE: 2.81, Cost 83.3 sec
+2026-05-12 00:11:17,636 - INFO - Epoch 105 Val, MSE: 15.29 MAE: 9.43, Cost 39.0 sec
+2026-05-12 00:11:17,636 - INFO - -----Epoch 106/200-----
+2026-05-12 00:12:41,264 - INFO - Epoch 106 Train, Loss: 2.68, OT Loss: -2.97e-07, Wass Distance: 592.68, OT obj value: 65.95, Count Loss: 2.28, TV Loss: 0.40, MSE: 5.73 MAE: 2.28, Cost 83.6 sec
+2026-05-12 00:12:41,544 - INFO - -----Epoch 107/200-----
+2026-05-12 00:14:04,915 - INFO - Epoch 107 Train, Loss: 3.76, OT Loss: -2.98e-08, Wass Distance: 595.05, OT obj value: 66.03, Count Loss: 3.33, TV Loss: 0.43, MSE: 9.10 MAE: 3.33, Cost 83.4 sec
+2026-05-12 00:14:05,184 - INFO - -----Epoch 108/200-----
+2026-05-12 00:15:28,762 - INFO - Epoch 108 Train, Loss: 3.27, OT Loss: -2.05e-07, Wass Distance: 601.89, OT obj value: 69.53, Count Loss: 2.84, TV Loss: 0.43, MSE: 5.89 MAE: 2.84, Cost 83.6 sec
+2026-05-12 00:15:29,056 - INFO - -----Epoch 109/200-----
+2026-05-12 00:16:52,711 - INFO - Epoch 109 Train, Loss: 2.34, OT Loss: -4.09e-07, Wass Distance: 606.56, OT obj value: 67.35, Count Loss: 1.94, TV Loss: 0.41, MSE: 3.61 MAE: 1.94, Cost 83.7 sec
+2026-05-12 00:16:52,965 - INFO - -----Epoch 110/200-----
+2026-05-12 00:18:16,074 - INFO - Epoch 110 Train, Loss: 3.25, OT Loss: -1.94e-07, Wass Distance: 606.91, OT obj value: 66.65, Count Loss: 2.82, TV Loss: 0.43, MSE: 7.75 MAE: 2.82, Cost 83.1 sec
+2026-05-12 00:18:55,261 - INFO - Epoch 110 Val, MSE: 15.29 MAE: 9.81, Cost 38.9 sec
+2026-05-12 00:18:55,261 - INFO - -----Epoch 111/200-----
+2026-05-12 00:20:18,716 - INFO - Epoch 111 Train, Loss: 2.70, OT Loss: 2.80e-07, Wass Distance: 602.64, OT obj value: 66.95, Count Loss: 2.29, TV Loss: 0.41, MSE: 4.63 MAE: 2.29, Cost 83.5 sec
+2026-05-12 00:20:18,969 - INFO - -----Epoch 112/200-----
+2026-05-12 00:21:41,971 - INFO - Epoch 112 Train, Loss: 2.78, OT Loss: -6.15e-08, Wass Distance: 612.77, OT obj value: 66.91, Count Loss: 2.38, TV Loss: 0.40, MSE: 4.62 MAE: 2.38, Cost 83.0 sec
+2026-05-12 00:21:42,265 - INFO - -----Epoch 113/200-----
+2026-05-12 00:23:04,800 - INFO - Epoch 113 Train, Loss: 2.98, OT Loss: 5.25e-07, Wass Distance: 599.92, OT obj value: 66.22, Count Loss: 2.59, TV Loss: 0.39, MSE: 5.94 MAE: 2.59, Cost 82.5 sec
+2026-05-12 00:23:05,067 - INFO - -----Epoch 114/200-----
+2026-05-12 00:24:27,949 - INFO - Epoch 114 Train, Loss: 3.59, OT Loss: -2.28e-07, Wass Distance: 576.77, OT obj value: 69.00, Count Loss: 3.15, TV Loss: 0.44, MSE: 6.98 MAE: 3.15, Cost 82.9 sec
+2026-05-12 00:24:28,216 - INFO - -----Epoch 115/200-----
+2026-05-12 00:25:51,485 - INFO - Epoch 115 Train, Loss: 2.73, OT Loss: 3.71e-07, Wass Distance: 601.64, OT obj value: 65.27, Count Loss: 2.31, TV Loss: 0.42, MSE: 4.34 MAE: 2.31, Cost 83.3 sec
+2026-05-12 00:26:30,778 - INFO - Epoch 115 Val, MSE: 15.33 MAE: 9.46, Cost 39.0 sec
+2026-05-12 00:26:30,778 - INFO - -----Epoch 116/200-----
+2026-05-12 00:27:53,859 - INFO - Epoch 116 Train, Loss: 2.55, OT Loss: -5.53e-07, Wass Distance: 583.40, OT obj value: 63.84, Count Loss: 2.15, TV Loss: 0.40, MSE: 4.62 MAE: 2.15, Cost 83.1 sec
+2026-05-12 00:27:54,126 - INFO - -----Epoch 117/200-----
+2026-05-12 00:29:17,422 - INFO - Epoch 117 Train, Loss: 3.06, OT Loss: 4.71e-07, Wass Distance: 590.14, OT obj value: 70.83, Count Loss: 2.65, TV Loss: 0.41, MSE: 6.88 MAE: 2.65, Cost 83.3 sec
+2026-05-12 00:29:17,688 - INFO - -----Epoch 118/200-----
+2026-05-12 00:30:40,664 - INFO - Epoch 118 Train, Loss: 2.58, OT Loss: -1.36e-07, Wass Distance: 598.78, OT obj value: 63.72, Count Loss: 2.19, TV Loss: 0.39, MSE: 4.71 MAE: 2.19, Cost 83.0 sec
+2026-05-12 00:30:40,917 - INFO - -----Epoch 119/200-----
+2026-05-12 00:32:04,159 - INFO - Epoch 119 Train, Loss: 3.42, OT Loss: 3.24e-07, Wass Distance: 592.09, OT obj value: 65.84, Count Loss: 2.97, TV Loss: 0.45, MSE: 7.74 MAE: 2.97, Cost 83.2 sec
+2026-05-12 00:32:04,429 - INFO - -----Epoch 120/200-----
+2026-05-12 00:33:27,842 - INFO - Epoch 120 Train, Loss: 2.79, OT Loss: 2.98e-07, Wass Distance: 587.79, OT obj value: 69.02, Count Loss: 2.37, TV Loss: 0.42, MSE: 6.93 MAE: 2.37, Cost 83.4 sec
+2026-05-12 00:34:07,095 - INFO - Epoch 120 Val, MSE: 30.96 MAE: 20.89, Cost 39.0 sec
+2026-05-12 00:34:07,095 - INFO - -----Epoch 121/200-----
+2026-05-12 00:35:30,003 - INFO - Epoch 121 Train, Loss: 2.86, OT Loss: 5.07e-07, Wass Distance: 593.29, OT obj value: 65.10, Count Loss: 2.47, TV Loss: 0.40, MSE: 6.72 MAE: 2.47, Cost 82.9 sec
+2026-05-12 00:35:30,273 - INFO - -----Epoch 122/200-----
+2026-05-12 00:36:53,632 - INFO - Epoch 122 Train, Loss: 2.64, OT Loss: -5.71e-07, Wass Distance: 579.64, OT obj value: 65.80, Count Loss: 2.24, TV Loss: 0.40, MSE: 4.36 MAE: 2.24, Cost 83.4 sec
+2026-05-12 00:36:53,899 - INFO - -----Epoch 123/200-----
+2026-05-12 00:38:16,903 - INFO - Epoch 123 Train, Loss: 2.87, OT Loss: -2.26e-07, Wass Distance: 575.47, OT obj value: 66.49, Count Loss: 2.47, TV Loss: 0.41, MSE: 5.17 MAE: 2.47, Cost 83.0 sec
+2026-05-12 00:38:17,167 - INFO - -----Epoch 124/200-----
+2026-05-12 00:39:40,383 - INFO - Epoch 124 Train, Loss: 2.63, OT Loss: 2.37e-07, Wass Distance: 576.37, OT obj value: 69.67, Count Loss: 2.23, TV Loss: 0.41, MSE: 4.51 MAE: 2.23, Cost 83.2 sec
+2026-05-12 00:39:40,650 - INFO - -----Epoch 125/200-----
+2026-05-12 00:41:04,505 - INFO - Epoch 125 Train, Loss: 2.55, OT Loss: -6.55e-07, Wass Distance: 580.18, OT obj value: 69.65, Count Loss: 2.12, TV Loss: 0.42, MSE: 4.12 MAE: 2.12, Cost 83.9 sec
+2026-05-12 00:41:43,719 - INFO - Epoch 125 Val, MSE: 17.91 MAE: 9.97, Cost 38.9 sec
+2026-05-12 00:41:43,719 - INFO - -----Epoch 126/200-----
+2026-05-12 00:43:06,997 - INFO - Epoch 126 Train, Loss: 2.83, OT Loss: 7.05e-08, Wass Distance: 565.45, OT obj value: 66.87, Count Loss: 2.40, TV Loss: 0.43, MSE: 4.44 MAE: 2.40, Cost 83.3 sec
+2026-05-12 00:43:07,254 - INFO - -----Epoch 127/200-----
+2026-05-12 00:44:30,403 - INFO - Epoch 127 Train, Loss: 2.60, OT Loss: -8.14e-07, Wass Distance: 565.14, OT obj value: 67.10, Count Loss: 2.20, TV Loss: 0.41, MSE: 5.39 MAE: 2.20, Cost 83.1 sec
+2026-05-12 00:44:30,669 - INFO - -----Epoch 128/200-----
+2026-05-12 00:45:53,871 - INFO - Epoch 128 Train, Loss: 2.37, OT Loss: 1.24e-07, Wass Distance: 585.36, OT obj value: 64.64, Count Loss: 1.97, TV Loss: 0.40, MSE: 4.09 MAE: 1.97, Cost 83.2 sec
+2026-05-12 00:45:54,125 - INFO - -----Epoch 129/200-----
+2026-05-12 00:47:17,687 - INFO - Epoch 129 Train, Loss: 2.55, OT Loss: 9.00e-08, Wass Distance: 561.21, OT obj value: 65.61, Count Loss: 2.16, TV Loss: 0.38, MSE: 4.72 MAE: 2.16, Cost 83.6 sec
+2026-05-12 00:47:17,954 - INFO - -----Epoch 130/200-----
+2026-05-12 00:48:41,183 - INFO - Epoch 130 Train, Loss: 2.82, OT Loss: -2.72e-07, Wass Distance: 559.21, OT obj value: 64.34, Count Loss: 2.43, TV Loss: 0.39, MSE: 6.35 MAE: 2.43, Cost 83.2 sec
+2026-05-12 00:49:20,436 - INFO - Epoch 130 Val, MSE: 15.44 MAE: 9.50, Cost 39.0 sec
+2026-05-12 00:49:20,436 - INFO - -----Epoch 131/200-----
+2026-05-12 00:50:43,464 - INFO - Epoch 131 Train, Loss: 2.88, OT Loss: 9.80e-08, Wass Distance: 567.72, OT obj value: 63.73, Count Loss: 2.46, TV Loss: 0.42, MSE: 6.88 MAE: 2.46, Cost 83.0 sec
+2026-05-12 00:50:43,731 - INFO - -----Epoch 132/200-----
+2026-05-12 00:52:06,826 - INFO - Epoch 132 Train, Loss: 3.13, OT Loss: 2.51e-07, Wass Distance: 560.64, OT obj value: 68.60, Count Loss: 2.72, TV Loss: 0.42, MSE: 7.13 MAE: 2.72, Cost 83.1 sec
+2026-05-12 00:52:07,093 - INFO - -----Epoch 133/200-----
+2026-05-12 00:53:30,428 - INFO - Epoch 133 Train, Loss: 2.95, OT Loss: -1.87e-07, Wass Distance: 579.15, OT obj value: 66.87, Count Loss: 2.55, TV Loss: 0.40, MSE: 6.92 MAE: 2.55, Cost 83.3 sec
+2026-05-12 00:53:30,708 - INFO - -----Epoch 134/200-----
+2026-05-12 00:54:53,697 - INFO - Epoch 134 Train, Loss: 2.94, OT Loss: -3.19e-07, Wass Distance: 562.88, OT obj value: 61.29, Count Loss: 2.55, TV Loss: 0.39, MSE: 5.20 MAE: 2.55, Cost 83.0 sec
+2026-05-12 00:54:53,964 - INFO - -----Epoch 135/200-----
+2026-05-12 00:56:16,792 - INFO - Epoch 135 Train, Loss: 3.07, OT Loss: -1.62e-08, Wass Distance: 576.66, OT obj value: 63.92, Count Loss: 2.65, TV Loss: 0.42, MSE: 6.46 MAE: 2.65, Cost 82.8 sec
+2026-05-12 00:56:56,046 - INFO - Epoch 135 Val, MSE: 20.49 MAE: 14.39, Cost 39.0 sec
+2026-05-12 00:56:56,046 - INFO - -----Epoch 136/200-----
+2026-05-12 00:58:18,554 - INFO - Epoch 136 Train, Loss: 2.37, OT Loss: 3.79e-08, Wass Distance: 547.71, OT obj value: 61.17, Count Loss: 1.97, TV Loss: 0.40, MSE: 4.01 MAE: 1.97, Cost 82.5 sec
+2026-05-12 00:58:18,821 - INFO - -----Epoch 137/200-----
+2026-05-12 00:59:41,666 - INFO - Epoch 137 Train, Loss: 3.34, OT Loss: 2.09e-07, Wass Distance: 564.74, OT obj value: 64.26, Count Loss: 2.92, TV Loss: 0.43, MSE: 8.16 MAE: 2.92, Cost 82.8 sec
+2026-05-12 00:59:41,929 - INFO - -----Epoch 138/200-----
+2026-05-12 01:01:04,691 - INFO - Epoch 138 Train, Loss: 3.41, OT Loss: -3.39e-07, Wass Distance: 588.34, OT obj value: 62.84, Count Loss: 2.98, TV Loss: 0.43, MSE: 8.13 MAE: 2.98, Cost 82.8 sec
+2026-05-12 01:01:04,957 - INFO - -----Epoch 139/200-----
+2026-05-12 01:02:28,159 - INFO - Epoch 139 Train, Loss: 3.22, OT Loss: 2.76e-07, Wass Distance: 560.42, OT obj value: 63.30, Count Loss: 2.84, TV Loss: 0.39, MSE: 5.15 MAE: 2.84, Cost 83.2 sec
+2026-05-12 01:02:28,439 - INFO - -----Epoch 140/200-----
+2026-05-12 01:03:51,788 - INFO - Epoch 140 Train, Loss: 2.87, OT Loss: -4.34e-07, Wass Distance: 561.98, OT obj value: 63.79, Count Loss: 2.46, TV Loss: 0.41, MSE: 5.96 MAE: 2.46, Cost 83.3 sec
+2026-05-12 01:04:30,882 - INFO - Epoch 140 Val, MSE: 16.42 MAE: 10.08, Cost 38.8 sec
+2026-05-12 01:04:30,882 - INFO - -----Epoch 141/200-----
+2026-05-12 01:05:53,910 - INFO - Epoch 141 Train, Loss: 2.88, OT Loss: 1.68e-07, Wass Distance: 559.10, OT obj value: 66.04, Count Loss: 2.45, TV Loss: 0.43, MSE: 6.96 MAE: 2.45, Cost 83.0 sec
+2026-05-12 01:05:54,193 - INFO - -----Epoch 142/200-----
+2026-05-12 01:07:17,637 - INFO - Epoch 142 Train, Loss: 2.49, OT Loss: 2.04e-07, Wass Distance: 564.89, OT obj value: 64.30, Count Loss: 2.08, TV Loss: 0.41, MSE: 5.88 MAE: 2.08, Cost 83.4 sec
+2026-05-12 01:07:17,895 - INFO - -----Epoch 143/200-----
+2026-05-12 01:08:41,127 - INFO - Epoch 143 Train, Loss: 2.60, OT Loss: -4.96e-07, Wass Distance: 554.69, OT obj value: 68.45, Count Loss: 2.21, TV Loss: 0.39, MSE: 4.41 MAE: 2.21, Cost 83.2 sec
+2026-05-12 01:08:41,394 - INFO - -----Epoch 144/200-----
+2026-05-12 01:10:04,609 - INFO - Epoch 144 Train, Loss: 2.59, OT Loss: -7.56e-08, Wass Distance: 563.19, OT obj value: 64.38, Count Loss: 2.18, TV Loss: 0.41, MSE: 6.30 MAE: 2.18, Cost 83.2 sec
+2026-05-12 01:10:04,874 - INFO - -----Epoch 145/200-----
+2026-05-12 01:11:28,305 - INFO - Epoch 145 Train, Loss: 3.05, OT Loss: 2.71e-07, Wass Distance: 539.27, OT obj value: 62.91, Count Loss: 2.67, TV Loss: 0.39, MSE: 5.07 MAE: 2.67, Cost 83.4 sec
+2026-05-12 01:12:07,425 - INFO - Epoch 145 Val, MSE: 19.90 MAE: 14.47, Cost 38.9 sec
+2026-05-12 01:12:07,425 - INFO - -----Epoch 146/200-----
+2026-05-12 01:13:30,773 - INFO - Epoch 146 Train, Loss: 2.96, OT Loss: -2.58e-07, Wass Distance: 541.50, OT obj value: 65.04, Count Loss: 2.57, TV Loss: 0.39, MSE: 6.78 MAE: 2.57, Cost 83.3 sec
+2026-05-12 01:13:31,042 - INFO - -----Epoch 147/200-----
+2026-05-12 01:14:54,482 - INFO - Epoch 147 Train, Loss: 2.51, OT Loss: 1.23e-07, Wass Distance: 561.09, OT obj value: 65.97, Count Loss: 2.12, TV Loss: 0.38, MSE: 4.26 MAE: 2.12, Cost 83.4 sec
+2026-05-12 01:14:54,749 - INFO - -----Epoch 148/200-----
+2026-05-12 01:16:18,871 - INFO - Epoch 148 Train, Loss: 3.08, OT Loss: 1.72e-07, Wass Distance: 562.80, OT obj value: 64.00, Count Loss: 2.66, TV Loss: 0.42, MSE: 6.59 MAE: 2.66, Cost 84.1 sec
+2026-05-12 01:16:19,160 - INFO - -----Epoch 149/200-----
+2026-05-12 01:17:43,140 - INFO - Epoch 149 Train, Loss: 2.14, OT Loss: -3.40e-07, Wass Distance: 546.58, OT obj value: 66.92, Count Loss: 1.75, TV Loss: 0.39, MSE: 4.09 MAE: 1.75, Cost 84.0 sec
+2026-05-12 01:17:43,416 - INFO - -----Epoch 150/200-----
+2026-05-12 01:19:06,863 - INFO - Epoch 150 Train, Loss: 2.67, OT Loss: 2.17e-07, Wass Distance: 547.11, OT obj value: 61.09, Count Loss: 2.27, TV Loss: 0.40, MSE: 5.51 MAE: 2.27, Cost 83.4 sec
+2026-05-12 01:19:46,063 - INFO - Epoch 150 Val, MSE: 14.55 MAE: 8.92, Cost 38.9 sec
+2026-05-12 01:19:46,063 - INFO - save best mse 14.55 mae 8.92 model epoch 150
+2026-05-12 01:19:46,156 - INFO - -----Epoch 151/200-----
+2026-05-12 01:21:09,944 - INFO - Epoch 151 Train, Loss: 3.12, OT Loss: -2.86e-07, Wass Distance: 548.78, OT obj value: 63.47, Count Loss: 2.70, TV Loss: 0.42, MSE: 6.25 MAE: 2.70, Cost 83.8 sec
+2026-05-12 01:21:10,238 - INFO - -----Epoch 152/200-----
+2026-05-12 01:22:33,533 - INFO - Epoch 152 Train, Loss: 2.91, OT Loss: -2.50e-07, Wass Distance: 559.48, OT obj value: 62.12, Count Loss: 2.49, TV Loss: 0.42, MSE: 7.59 MAE: 2.49, Cost 83.3 sec
+2026-05-12 01:22:33,786 - INFO - -----Epoch 153/200-----
+2026-05-12 01:23:57,082 - INFO - Epoch 153 Train, Loss: 2.52, OT Loss: 1.74e-08, Wass Distance: 548.02, OT obj value: 60.17, Count Loss: 2.13, TV Loss: 0.40, MSE: 5.59 MAE: 2.13, Cost 83.3 sec
+2026-05-12 01:23:57,362 - INFO - -----Epoch 154/200-----
+2026-05-12 01:25:20,911 - INFO - Epoch 154 Train, Loss: 2.89, OT Loss: 4.39e-07, Wass Distance: 537.37, OT obj value: 63.40, Count Loss: 2.48, TV Loss: 0.40, MSE: 7.09 MAE: 2.48, Cost 83.5 sec
+2026-05-12 01:25:21,178 - INFO - -----Epoch 155/200-----
+2026-05-12 01:26:44,913 - INFO - Epoch 155 Train, Loss: 2.70, OT Loss: 7.93e-08, Wass Distance: 545.48, OT obj value: 60.58, Count Loss: 2.29, TV Loss: 0.41, MSE: 5.41 MAE: 2.29, Cost 83.7 sec
+2026-05-12 01:27:24,127 - INFO - Epoch 155 Val, MSE: 20.83 MAE: 13.29, Cost 38.9 sec
+2026-05-12 01:27:24,127 - INFO - -----Epoch 156/200-----
+2026-05-12 01:28:47,648 - INFO - Epoch 156 Train, Loss: 2.70, OT Loss: -1.89e-07, Wass Distance: 542.71, OT obj value: 63.36, Count Loss: 2.28, TV Loss: 0.42, MSE: 4.98 MAE: 2.28, Cost 83.5 sec
+2026-05-12 01:28:47,915 - INFO - -----Epoch 157/200-----
+2026-05-12 01:30:11,250 - INFO - Epoch 157 Train, Loss: 2.73, OT Loss: 1.22e-07, Wass Distance: 524.98, OT obj value: 69.16, Count Loss: 2.34, TV Loss: 0.39, MSE: 5.02 MAE: 2.34, Cost 83.3 sec
+2026-05-12 01:30:11,517 - INFO - -----Epoch 158/200-----
+2026-05-12 01:31:35,399 - INFO - Epoch 158 Train, Loss: 2.86, OT Loss: 1.08e-07, Wass Distance: 549.28, OT obj value: 61.62, Count Loss: 2.45, TV Loss: 0.41, MSE: 6.83 MAE: 2.45, Cost 83.9 sec
+2026-05-12 01:31:35,692 - INFO - -----Epoch 159/200-----
+2026-05-12 01:32:59,868 - INFO - Epoch 159 Train, Loss: 3.44, OT Loss: -3.87e-09, Wass Distance: 536.59, OT obj value: 63.42, Count Loss: 3.04, TV Loss: 0.40, MSE: 7.02 MAE: 3.04, Cost 84.2 sec
+2026-05-12 01:33:00,135 - INFO - -----Epoch 160/200-----
+2026-05-12 01:34:24,151 - INFO - Epoch 160 Train, Loss: 2.70, OT Loss: 1.51e-08, Wass Distance: 544.52, OT obj value: 65.65, Count Loss: 2.30, TV Loss: 0.40, MSE: 4.61 MAE: 2.30, Cost 84.0 sec
+2026-05-12 01:35:03,417 - INFO - Epoch 160 Val, MSE: 26.84 MAE: 16.92, Cost 39.0 sec
+2026-05-12 01:35:03,417 - INFO - -----Epoch 161/200-----
+2026-05-12 01:36:27,206 - INFO - Epoch 161 Train, Loss: 3.86, OT Loss: -1.86e-07, Wass Distance: 543.65, OT obj value: 57.02, Count Loss: 3.43, TV Loss: 0.42, MSE: 9.72 MAE: 3.43, Cost 83.8 sec
+2026-05-12 01:36:27,488 - INFO - -----Epoch 162/200-----
+2026-05-12 01:37:51,075 - INFO - Epoch 162 Train, Loss: 3.18, OT Loss: 1.03e-07, Wass Distance: 537.47, OT obj value: 62.07, Count Loss: 2.78, TV Loss: 0.40, MSE: 8.16 MAE: 2.78, Cost 83.6 sec
+2026-05-12 01:37:51,341 - INFO - -----Epoch 163/200-----
+2026-05-12 01:39:14,837 - INFO - Epoch 163 Train, Loss: 2.55, OT Loss: 2.70e-08, Wass Distance: 543.41, OT obj value: 59.53, Count Loss: 2.13, TV Loss: 0.42, MSE: 4.03 MAE: 2.13, Cost 83.5 sec
+2026-05-12 01:39:15,113 - INFO - -----Epoch 164/200-----
+2026-05-12 01:40:38,372 - INFO - Epoch 164 Train, Loss: 2.56, OT Loss: 1.40e-07, Wass Distance: 525.39, OT obj value: 60.64, Count Loss: 2.18, TV Loss: 0.38, MSE: 5.96 MAE: 2.18, Cost 83.3 sec
+2026-05-12 01:40:38,639 - INFO - -----Epoch 165/200-----
+2026-05-12 01:42:02,294 - INFO - Epoch 165 Train, Loss: 2.65, OT Loss: 1.53e-07, Wass Distance: 528.49, OT obj value: 56.83, Count Loss: 2.25, TV Loss: 0.39, MSE: 6.62 MAE: 2.25, Cost 83.7 sec
+2026-05-12 01:42:41,598 - INFO - Epoch 165 Val, MSE: 15.62 MAE: 9.43, Cost 39.0 sec
+2026-05-12 01:42:41,600 - INFO - -----Epoch 166/200-----
+2026-05-12 01:44:05,039 - INFO - Epoch 166 Train, Loss: 3.06, OT Loss: 3.88e-07, Wass Distance: 535.05, OT obj value: 61.76, Count Loss: 2.67, TV Loss: 0.39, MSE: 7.06 MAE: 2.67, Cost 83.4 sec
+2026-05-12 01:44:05,296 - INFO - -----Epoch 167/200-----
+2026-05-12 01:45:28,938 - INFO - Epoch 167 Train, Loss: 2.96, OT Loss: -2.61e-07, Wass Distance: 537.98, OT obj value: 62.91, Count Loss: 2.54, TV Loss: 0.42, MSE: 5.11 MAE: 2.54, Cost 83.6 sec
+2026-05-12 01:45:29,218 - INFO - -----Epoch 168/200-----
+2026-05-12 01:46:52,807 - INFO - Epoch 168 Train, Loss: 3.02, OT Loss: -1.72e-07, Wass Distance: 522.60, OT obj value: 59.80, Count Loss: 2.66, TV Loss: 0.36, MSE: 8.01 MAE: 2.66, Cost 83.6 sec
+2026-05-12 01:46:53,074 - INFO - -----Epoch 169/200-----
+2026-05-12 01:48:16,556 - INFO - Epoch 169 Train, Loss: 3.45, OT Loss: 6.33e-07, Wass Distance: 534.50, OT obj value: 64.69, Count Loss: 3.05, TV Loss: 0.41, MSE: 8.23 MAE: 3.05, Cost 83.5 sec
+2026-05-12 01:48:16,836 - INFO - -----Epoch 170/200-----
+2026-05-12 01:49:40,118 - INFO - Epoch 170 Train, Loss: 3.08, OT Loss: -3.63e-07, Wass Distance: 534.43, OT obj value: 62.06, Count Loss: 2.65, TV Loss: 0.43, MSE: 6.81 MAE: 2.65, Cost 83.3 sec
+2026-05-12 01:50:19,491 - INFO - Epoch 170 Val, MSE: 34.87 MAE: 23.65, Cost 39.1 sec
+2026-05-12 01:50:19,491 - INFO - -----Epoch 171/200-----
+2026-05-12 01:51:42,552 - INFO - Epoch 171 Train, Loss: 3.03, OT Loss: -1.67e-07, Wass Distance: 527.58, OT obj value: 64.04, Count Loss: 2.61, TV Loss: 0.42, MSE: 5.39 MAE: 2.61, Cost 83.1 sec
+2026-05-12 01:51:42,799 - INFO - -----Epoch 172/200-----
+2026-05-12 01:53:05,961 - INFO - Epoch 172 Train, Loss: 3.11, OT Loss: -3.86e-07, Wass Distance: 523.54, OT obj value: 62.97, Count Loss: 2.71, TV Loss: 0.40, MSE: 4.96 MAE: 2.71, Cost 83.2 sec
+2026-05-12 01:53:06,228 - INFO - -----Epoch 173/200-----
+2026-05-12 01:54:29,243 - INFO - Epoch 173 Train, Loss: 2.90, OT Loss: -1.07e-07, Wass Distance: 519.77, OT obj value: 62.83, Count Loss: 2.48, TV Loss: 0.42, MSE: 6.33 MAE: 2.48, Cost 83.0 sec
+2026-05-12 01:54:29,510 - INFO - -----Epoch 174/200-----
+2026-05-12 01:55:52,391 - INFO - Epoch 174 Train, Loss: 3.05, OT Loss: 5.13e-07, Wass Distance: 530.74, OT obj value: 59.34, Count Loss: 2.63, TV Loss: 0.42, MSE: 7.24 MAE: 2.63, Cost 82.9 sec
+2026-05-12 01:55:52,658 - INFO - -----Epoch 175/200-----
+2026-05-12 01:57:16,367 - INFO - Epoch 175 Train, Loss: 2.51, OT Loss: 7.51e-08, Wass Distance: 522.48, OT obj value: 58.82, Count Loss: 2.09, TV Loss: 0.42, MSE: 3.88 MAE: 2.09, Cost 83.7 sec
+2026-05-12 01:57:55,634 - INFO - Epoch 175 Val, MSE: 15.17 MAE: 8.85, Cost 39.0 sec
+2026-05-12 01:57:55,634 - INFO - -----Epoch 176/200-----
+2026-05-12 01:59:18,848 - INFO - Epoch 176 Train, Loss: 2.98, OT Loss: -2.46e-09, Wass Distance: 539.34, OT obj value: 61.24, Count Loss: 2.56, TV Loss: 0.42, MSE: 7.01 MAE: 2.56, Cost 83.2 sec
+2026-05-12 01:59:19,128 - INFO - -----Epoch 177/200-----
+2026-05-12 02:00:41,904 - INFO - Epoch 177 Train, Loss: 3.03, OT Loss: -1.54e-08, Wass Distance: 531.73, OT obj value: 60.48, Count Loss: 2.63, TV Loss: 0.40, MSE: 6.68 MAE: 2.63, Cost 82.8 sec
+2026-05-12 02:00:42,197 - INFO - -----Epoch 178/200-----
+2026-05-12 02:02:04,972 - INFO - Epoch 178 Train, Loss: 2.16, OT Loss: 1.38e-07, Wass Distance: 504.66, OT obj value: 58.97, Count Loss: 1.79, TV Loss: 0.37, MSE: 3.92 MAE: 1.79, Cost 82.8 sec
+2026-05-12 02:02:05,252 - INFO - -----Epoch 179/200-----
+2026-05-12 02:03:28,654 - INFO - Epoch 179 Train, Loss: 2.34, OT Loss: 3.61e-07, Wass Distance: 532.35, OT obj value: 60.66, Count Loss: 1.91, TV Loss: 0.43, MSE: 4.64 MAE: 1.91, Cost 83.4 sec
+2026-05-12 02:03:28,925 - INFO - -----Epoch 180/200-----
+2026-05-12 02:04:52,243 - INFO - Epoch 180 Train, Loss: 2.82, OT Loss: -2.87e-07, Wass Distance: 526.43, OT obj value: 62.22, Count Loss: 2.41, TV Loss: 0.41, MSE: 5.98 MAE: 2.41, Cost 83.3 sec
+2026-05-12 02:05:31,496 - INFO - Epoch 180 Val, MSE: 15.43 MAE: 8.49, Cost 39.0 sec
+2026-05-12 02:05:31,496 - INFO - -----Epoch 181/200-----
+2026-05-12 02:06:54,980 - INFO - Epoch 181 Train, Loss: 2.46, OT Loss: -1.03e-07, Wass Distance: 529.50, OT obj value: 59.71, Count Loss: 2.08, TV Loss: 0.39, MSE: 6.08 MAE: 2.08, Cost 83.5 sec
+2026-05-12 02:06:55,258 - INFO - -----Epoch 182/200-----
+2026-05-12 02:08:18,339 - INFO - Epoch 182 Train, Loss: 2.40, OT Loss: 1.35e-07, Wass Distance: 501.45, OT obj value: 65.46, Count Loss: 2.00, TV Loss: 0.41, MSE: 3.85 MAE: 2.00, Cost 83.1 sec
+2026-05-12 02:08:18,593 - INFO - -----Epoch 183/200-----
+2026-05-12 02:09:41,608 - INFO - Epoch 183 Train, Loss: 2.64, OT Loss: -1.33e-07, Wass Distance: 511.74, OT obj value: 58.92, Count Loss: 2.23, TV Loss: 0.41, MSE: 4.78 MAE: 2.23, Cost 83.0 sec
+2026-05-12 02:09:41,861 - INFO - -----Epoch 184/200-----
+2026-05-12 02:11:04,730 - INFO - Epoch 184 Train, Loss: 2.26, OT Loss: 3.00e-07, Wass Distance: 526.61, OT obj value: 56.48, Count Loss: 1.87, TV Loss: 0.39, MSE: 3.57 MAE: 1.87, Cost 82.9 sec
+2026-05-12 02:11:04,983 - INFO - -----Epoch 185/200-----
+2026-05-12 02:12:28,118 - INFO - Epoch 185 Train, Loss: 2.48, OT Loss: -3.09e-07, Wass Distance: 514.44, OT obj value: 63.97, Count Loss: 2.10, TV Loss: 0.38, MSE: 5.89 MAE: 2.10, Cost 83.1 sec
+2026-05-12 02:13:07,345 - INFO - Epoch 185 Val, MSE: 14.67 MAE: 8.75, Cost 39.0 sec
+2026-05-12 02:13:07,345 - INFO - -----Epoch 186/200-----
+2026-05-12 02:14:30,560 - INFO - Epoch 186 Train, Loss: 2.51, OT Loss: 5.38e-07, Wass Distance: 524.22, OT obj value: 59.54, Count Loss: 2.10, TV Loss: 0.40, MSE: 6.17 MAE: 2.10, Cost 83.2 sec
+2026-05-12 02:14:30,853 - INFO - -----Epoch 187/200-----
+2026-05-12 02:15:54,309 - INFO - Epoch 187 Train, Loss: 2.54, OT Loss: -1.53e-07, Wass Distance: 508.13, OT obj value: 59.39, Count Loss: 2.14, TV Loss: 0.40, MSE: 4.85 MAE: 2.14, Cost 83.5 sec
+2026-05-12 02:15:54,576 - INFO - -----Epoch 188/200-----
+2026-05-12 02:17:17,950 - INFO - Epoch 188 Train, Loss: 2.91, OT Loss: -2.89e-07, Wass Distance: 501.12, OT obj value: 59.35, Count Loss: 2.54, TV Loss: 0.37, MSE: 5.94 MAE: 2.54, Cost 83.4 sec
+2026-05-12 02:17:18,217 - INFO - -----Epoch 189/200-----
+2026-05-12 02:18:41,446 - INFO - Epoch 189 Train, Loss: 2.37, OT Loss: 5.74e-07, Wass Distance: 519.47, OT obj value: 60.34, Count Loss: 2.00, TV Loss: 0.37, MSE: 4.67 MAE: 2.00, Cost 83.2 sec
+2026-05-12 02:18:41,713 - INFO - -----Epoch 190/200-----
+2026-05-12 02:20:04,901 - INFO - Epoch 190 Train, Loss: 2.68, OT Loss: 6.78e-08, Wass Distance: 510.83, OT obj value: 55.75, Count Loss: 2.27, TV Loss: 0.41, MSE: 4.36 MAE: 2.27, Cost 83.2 sec
+2026-05-12 02:20:44,261 - INFO - Epoch 190 Val, MSE: 15.31 MAE: 9.30, Cost 39.1 sec
+2026-05-12 02:20:44,261 - INFO - -----Epoch 191/200-----
+2026-05-12 02:22:07,703 - INFO - Epoch 191 Train, Loss: 2.78, OT Loss: -7.64e-07, Wass Distance: 508.62, OT obj value: 57.22, Count Loss: 2.36, TV Loss: 0.42, MSE: 4.73 MAE: 2.36, Cost 83.4 sec
+2026-05-12 02:22:07,983 - INFO - -----Epoch 192/200-----
+2026-05-12 02:23:31,225 - INFO - Epoch 192 Train, Loss: 2.67, OT Loss: -4.64e-08, Wass Distance: 501.80, OT obj value: 62.99, Count Loss: 2.28, TV Loss: 0.40, MSE: 5.44 MAE: 2.28, Cost 83.2 sec
+2026-05-12 02:23:31,505 - INFO - -----Epoch 193/200-----
+2026-05-12 02:24:54,667 - INFO - Epoch 193 Train, Loss: 2.35, OT Loss: 4.83e-07, Wass Distance: 512.36, OT obj value: 54.77, Count Loss: 1.95, TV Loss: 0.40, MSE: 4.74 MAE: 1.95, Cost 83.2 sec
+2026-05-12 02:24:54,947 - INFO - -----Epoch 194/200-----
+2026-05-12 02:26:18,095 - INFO - Epoch 194 Train, Loss: 3.05, OT Loss: -2.08e-07, Wass Distance: 513.62, OT obj value: 59.04, Count Loss: 2.67, TV Loss: 0.38, MSE: 7.56 MAE: 2.67, Cost 83.1 sec
+2026-05-12 02:26:18,371 - INFO - -----Epoch 195/200-----
+2026-05-12 02:27:41,671 - INFO - Epoch 195 Train, Loss: 3.00, OT Loss: -3.46e-08, Wass Distance: 505.26, OT obj value: 59.45, Count Loss: 2.60, TV Loss: 0.40, MSE: 6.23 MAE: 2.60, Cost 83.3 sec
+2026-05-12 02:28:20,884 - INFO - Epoch 195 Val, MSE: 14.97 MAE: 8.80, Cost 38.9 sec
+2026-05-12 02:28:20,884 - INFO - -----Epoch 196/200-----
+2026-05-12 02:29:44,272 - INFO - Epoch 196 Train, Loss: 3.62, OT Loss: -4.04e-07, Wass Distance: 512.93, OT obj value: 61.42, Count Loss: 3.18, TV Loss: 0.44, MSE: 8.59 MAE: 3.18, Cost 83.4 sec
+2026-05-12 02:29:44,553 - INFO - -----Epoch 197/200-----
+2026-05-12 02:31:07,807 - INFO - Epoch 197 Train, Loss: 3.66, OT Loss: -2.19e-07, Wass Distance: 506.27, OT obj value: 62.41, Count Loss: 3.26, TV Loss: 0.40, MSE: 6.67 MAE: 3.26, Cost 83.2 sec
+2026-05-12 02:31:08,074 - INFO - -----Epoch 198/200-----
+2026-05-12 02:32:31,543 - INFO - Epoch 198 Train, Loss: 2.19, OT Loss: -1.23e-07, Wass Distance: 498.05, OT obj value: 63.77, Count Loss: 1.82, TV Loss: 0.38, MSE: 3.45 MAE: 1.82, Cost 83.5 sec
+2026-05-12 02:32:31,796 - INFO - -----Epoch 199/200-----
+2026-05-12 02:33:55,238 - INFO - Epoch 199 Train, Loss: 2.26, OT Loss: -1.71e-07, Wass Distance: 495.95, OT obj value: 56.16, Count Loss: 1.87, TV Loss: 0.39, MSE: 4.71 MAE: 1.87, Cost 83.4 sec
+2026-05-12 02:33:55,505 - INFO - -----Epoch 200/200-----
+2026-05-12 02:35:18,720 - INFO - Epoch 200 Train, Loss: 2.08, OT Loss: 3.74e-07, Wass Distance: 503.66, OT obj value: 57.97, Count Loss: 1.70, TV Loss: 0.38, MSE: 3.83 MAE: 1.70, Cost 83.2 sec
+2026-05-12 02:35:58,053 - INFO - Epoch 200 Val, MSE: 16.51 MAE: 10.70, Cost 39.1 sec

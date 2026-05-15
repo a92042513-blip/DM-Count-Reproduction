@@ -1,0 +1,17 @@
+2026-05-11 18:30:47,594 - INFO - data_dir       :	C:\Users\Alfred\Documents\課程\下\類神經病\archive\ShanghaiTech\part_B
+2026-05-11 18:30:47,596 - INFO - dataset        :	shb
+2026-05-11 18:30:47,596 - INFO - lr             :	1e-05
+2026-05-11 18:30:47,596 - INFO - weight_decay   :	0.0001
+2026-05-11 18:30:47,596 - INFO - resume         :	
+2026-05-11 18:30:47,596 - INFO - max_epoch      :	1000
+2026-05-11 18:30:47,597 - INFO - val_epoch      :	5
+2026-05-11 18:30:47,597 - INFO - val_start      :	50
+2026-05-11 18:30:47,597 - INFO - batch_size     :	10
+2026-05-11 18:30:47,597 - INFO - device         :	0
+2026-05-11 18:30:47,598 - INFO - num_workers    :	3
+2026-05-11 18:30:47,598 - INFO - crop_size      :	512
+2026-05-11 18:30:47,598 - INFO - wot            :	0.1
+2026-05-11 18:30:47,598 - INFO - wtv            :	0.01
+2026-05-11 18:30:47,598 - INFO - reg            :	10.0
+2026-05-11 18:30:47,599 - INFO - num_of_iter_in_ot:	100
+2026-05-11 18:30:47,599 - INFO - norm_cood      :	0

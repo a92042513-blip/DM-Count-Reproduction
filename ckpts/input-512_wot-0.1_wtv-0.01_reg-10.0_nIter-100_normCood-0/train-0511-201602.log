@@ -1,0 +1,34 @@
+2026-05-11 20:16:02,193 - INFO - data_dir       :	C:\Users\Alfred\Documents\課程\下\類神經病\archive\ShanghaiTech\part_B
+2026-05-11 20:16:02,193 - INFO - dataset        :	shb
+2026-05-11 20:16:02,193 - INFO - lr             :	1e-05
+2026-05-11 20:16:02,193 - INFO - weight_decay   :	0.0001
+2026-05-11 20:16:02,193 - INFO - resume         :	
+2026-05-11 20:16:02,193 - INFO - max_epoch      :	1000
+2026-05-11 20:16:02,193 - INFO - val_epoch      :	5
+2026-05-11 20:16:02,193 - INFO - val_start      :	50
+2026-05-11 20:16:02,193 - INFO - batch_size     :	10
+2026-05-11 20:16:02,193 - INFO - device         :	0
+2026-05-11 20:16:02,193 - INFO - num_workers    :	3
+2026-05-11 20:16:02,193 - INFO - crop_size      :	512
+2026-05-11 20:16:02,193 - INFO - wot            :	0.1
+2026-05-11 20:16:02,193 - INFO - wtv            :	0.01
+2026-05-11 20:16:02,193 - INFO - reg            :	10.0
+2026-05-11 20:16:02,206 - INFO - num_of_iter_in_ot:	100
+2026-05-11 20:16:02,206 - INFO - norm_cood      :	0
+2026-05-11 20:16:02,260 - INFO - using 1 gpus
+2026-05-11 20:16:08,408 - INFO - random initialization
+2026-05-11 20:16:08,459 - INFO - -----Epoch 0/1000-----
+2026-05-11 20:18:43,405 - INFO - Epoch 0 Train, Loss: 10.96, OT Loss: -2.23e-07, Wass Distance: 1194.58, OT obj value: 130.33, Count Loss: 10.46, TV Loss: 0.50, MSE: 19.80 MAE: 10.46, Cost 154.9 sec
+2026-05-11 20:18:43,716 - INFO - -----Epoch 1/1000-----
+2026-05-11 20:22:13,126 - INFO - Epoch 1 Train, Loss: 6.66, OT Loss: 3.01e-07, Wass Distance: 1173.98, OT obj value: 101.04, Count Loss: 6.15, TV Loss: 0.51, MSE: 13.16 MAE: 6.15, Cost 209.4 sec
+2026-05-11 20:22:13,412 - INFO - -----Epoch 2/1000-----
+2026-05-11 20:26:55,181 - INFO - Epoch 2 Train, Loss: 6.21, OT Loss: 2.60e-07, Wass Distance: 1112.43, OT obj value: 97.70, Count Loss: 5.68, TV Loss: 0.53, MSE: 11.27 MAE: 5.68, Cost 281.8 sec
+2026-05-11 20:26:55,448 - INFO - -----Epoch 3/1000-----
+2026-05-11 20:35:10,831 - INFO - Epoch 3 Train, Loss: 5.59, OT Loss: -2.41e-07, Wass Distance: 1055.13, OT obj value: 102.08, Count Loss: 5.11, TV Loss: 0.48, MSE: 11.44 MAE: 5.11, Cost 495.4 sec
+2026-05-11 20:35:11,151 - INFO - -----Epoch 4/1000-----
+2026-05-11 20:49:36,341 - INFO - Epoch 4 Train, Loss: 4.81, OT Loss: 8.79e-08, Wass Distance: 1022.05, OT obj value: 96.45, Count Loss: 4.33, TV Loss: 0.47, MSE: 8.59 MAE: 4.33, Cost 865.2 sec
+2026-05-11 20:49:36,647 - INFO - -----Epoch 5/1000-----
+2026-05-11 21:03:16,928 - INFO - Epoch 5 Train, Loss: 4.97, OT Loss: 7.04e-07, Wass Distance: 989.43, OT obj value: 97.37, Count Loss: 4.49, TV Loss: 0.48, MSE: 11.29 MAE: 4.49, Cost 820.3 sec
+2026-05-11 21:03:17,206 - INFO - -----Epoch 6/1000-----
+2026-05-11 21:16:17,740 - INFO - Epoch 6 Train, Loss: 5.18, OT Loss: 4.03e-07, Wass Distance: 969.81, OT obj value: 90.90, Count Loss: 4.71, TV Loss: 0.47, MSE: 11.49 MAE: 4.71, Cost 780.5 sec
+2026-05-11 21:16:18,047 - INFO - -----Epoch 7/1000-----
